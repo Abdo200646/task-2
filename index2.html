@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام تقييم أداء الموظفين</title>
+    <!-- استدعاء خط Cairo للعربية -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- استدعاء مكتبة الأيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+
+</head>
+<body>
+
+    <div class="header-section">
+        <h1>نظام تقييم أداء الموظفين</h1>
+        <p>أدخل درجات الموظف للحصول على تقييم شامل</p>
+    </div>
+
+    <div class="card">
+        <!-- الصف الأول والثاني: المربعات الصغيرة -->
+        <div class="stats-grid">
+            <!-- الإنتاجية -->
+            <div class="stat-box">
+                <span class="stat-label">الإنتاجية</span>
+                <span class="stat-value" id="stat-value-1">95</span>
+            </div>
+            
+            <!-- الالتزام -->
+            <div class="stat-box">
+                <span class="stat-label">الالتزام</span>
+                <span class="stat-value" id="stat-value-2">88</span>
+            </div>
+
+            <!-- روح التعاون -->
+            <div class="stat-box">
+                <span class="stat-label">روح التعاون مع الفريق</span>
+                <span class="stat-value" id="stat-value-3">88</span>
+            </div>
+
+            <!-- المتوسط -->
+            <div class="stat-box">
+                <span class="stat-label">المتوسط</span>
+                <span class="stat-value" id="stat-value-4">90</span>
+            </div>
+        </div>
+
+        <!-- الأشرطة السفلية -->
+        <div class="result-bars">
+            <!-- المتوسط العام -->
+            <div class="blue-bar blue-bar-1">
+                <span class="label">المتوسط العام</span>
+                <span class="value" id="stat-value-5">90</span>
+            </div>
+
+            <!-- نتيجة التقييم -->
+            <div class="blue-bar blue-bar-1">
+                <span class="label">نتيجة التقييم</span>
+                <div class="value" id="stat-value-6">
+                    ممتاز جدًا
+                    <i class="fas fa-gem diamond-icon"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script2.js"></script>
+</body>
+</html>
